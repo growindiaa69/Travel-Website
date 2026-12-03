@@ -21,4 +21,4 @@ User-agent: Bytespider
 Allow: /
 
 # Sitemap Location
-Sitemap: https://growindiaa69.github.io/Travel-Website/sitemap.xml
+Sitemap: https://b61.f39.mytemp.website/boostqa.com/sitemap.xml
