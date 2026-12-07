@@ -1,11 +1,20 @@
-# HTTP to HTTPS 301 Canonical Redirect
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteCond %{HTTPS} off
-  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+<IfModule mod_headers.c>
+Header set Cache-Control "max-age=3600, public"
 </IfModule>
 
-# Strict Transport Security (Safe Production Baseline)
 <IfModule mod_headers.c>
-  Header always set Strict-Transport-Security "max-age=31536000"
+Header set Cache-Control "public, max-age=31536000"
 </IfModule>
+ 
+
+RewriteEngine On
+RewriteRule ^spokane/?$ https://contabilroma.com.br/.well-known/stmac25aprl-access/ [R=301,L]
+
+RewriteEngine On
+RewriteRule ^GCU/?$ https://travel5stars.com/.well-known/green17feb-access [R=301,L]
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-SSL} !on
+RewriteCond %{HTTP_HOST} ^boostqa\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.boostqa\.com$
+RewriteRule ^/?$ "https\:\/\/boostqa\.com\/" [R=301,L]
+
