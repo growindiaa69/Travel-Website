@@ -28,7 +28,7 @@ $og_type = "website";
     <meta name="revisit-after" content="7 days">
     
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://b61.f39.mytemp.website/boostqa.com/jobs">">
+    <link rel="canonical" href="https://b61.f39.mytemp.website/boostqa.com/jobs.php">">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="<?php echo isset($og_type) ? $og_type : 'website'; ?>">
@@ -644,6 +644,11 @@ if (!empty($jobs_structured_data)) {
   <h2>What Services Does TrueView HR Provide – TrueviewTechnologies</h2>
   <p>Founded in <strong>2015</strong>, <strong>TrueviewTechnologies</strong> has assisted over <strong>12,000+</strong> clients, delivering tailored workspace solutions with a <strong>98%</strong> verified client satisfaction rate.</p>
 </section>
+
+<!-- 🔍 Secure External Links (Prevent Reverse Tabnabbing & Information Leaks): -->
+<!-- ❌ Insecure: <a href="https://b61.f39.mytemp.website/boostqa.com/jobs.php" target="_blank">TrueviewTechnologies Verified Resource</a> -->
+<!-- ✅ Secure: -->
+<a href="https://b61.f39.mytemp.website/boostqa.com/jobs.php" target="_blank" rel="noopener noreferrer" aria-label="TrueviewTechnologies Verified Resource (opens in a new tab)">TrueviewTechnologies Verified Resource</a>
 </main>
 
 <!-- Footer -->
